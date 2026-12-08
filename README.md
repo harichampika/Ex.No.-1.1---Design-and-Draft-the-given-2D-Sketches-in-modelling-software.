@@ -1,4 +1,4 @@
-<img width="842" height="529" alt="image" src="https://github.com/user-attachments/assets/e3c409af-82af-474b-9f5b-17e8e23faa40" /># Ex.No.-1.1-Design and Draft the given 2D Sketches in modelling software.
+# Ex.No.-1.1-Design and Draft the given 2D Sketches in modelling software.
 
 ## AIM
 
@@ -13,7 +13,7 @@ To sketch the given drawing with dimensions using fusion 360 tool.
   
 ## PROCEDURE
   
-  1.Create a New Sketc
+  1.Create a New Sketch
 
     -Open Autodesk Fusion 360 and start a new design.-
     -In the Design workspace, choose Create Sketch.- Select the XY Plane as the sketch plane.
